@@ -1,0 +1,19 @@
+/* Urdu only. Real Nastaliq letters, shipped with the app: Noto Nastaliq Urdu (fonts/NASTALIQ-LICENCE.txt) */
+@font-face{font-family:'Noto Nastaliq Urdu';font-style:normal;font-weight:400 800;font-display:swap;src:url(../fonts/nastaliq-urdu.woff2) format('woff2');unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFE}
+/* js/lab.js puts every run of Urdu into <bdi class="ur" lang="ur">: right to left inside, never mixed up with the English around it.
+   Nastaliq letters step down a slope, so they need a bigger size and much more room above and below than English */
+bdi.ur{direction:rtl;unicode-bidi:isolate;font-family:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq','Urdu Typesetting',serif;font-weight:500;font-style:normal;font-size:1.22em;line-height:2.15;letter-spacing:0;white-space:nowrap;text-transform:none;padding:0 .12em 0 .24em}
+.uw bdi.ur{white-space:normal}
+/* a line that is Urdu and nothing else (a note, an answer) is bigger */
+.opt bdi.ur,.chip bdi.ur,.slot2 bdi.ur{font-size:1.3em}
+.opt.uo{padding-top:4px;padding-bottom:8px}
+.opt.uo bdi.ur{font-size:1.65em}
+.sheet .wbig bdi.ur{font-size:1.35em}
+.btn bdi.ur{font-size:1.15em;line-height:1.9}
+/* the word buttons inside a sentence keep script and reading help together on one line */
+.wd{white-space:nowrap}
+.wd bdi.ur{line-height:1.9}
+/* no "Say it" with a device voice: most devices have no Urdu voice, or a wrong one */
+#wsay{display:none!important}
+.blank bdi.ur{line-height:1.6}
+@media (max-width:360px){bdi.ur{font-size:1.15em}}

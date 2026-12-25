@@ -1,0 +1,17 @@
+{
+  "id": "urdu-lab",
+  "repo": "urdu-lab",
+  "name": "Urdu",
+  "shortName": "Urdu",
+  "title": "Urdu: story lessons for ages 8 to 12 | Learn with Famza",
+  "description": "Reading Urdu told as a story for ages 8 to 12: right to left, dots, joined letters, small marks, he-words and she-words. For children who hear Urdu at home.",
+  "about": "Urdu is a set of story lessons for children aged 8 to 12 who hear Urdu at home but read English more easily. In a truck-paint yard on a hill road, children read wobbly notes to find out who writes them. It is a first look that builds ideas children meet later at O Level and IGCSE.",
+  "icon": "🚚",
+  "themeColour": "#1f6f78",
+  "offline": true,
+  "notes": [
+    "The Urdu is everyday Urdu, with a reading help in English letters. Every word was checked against dictionaries. No Urdu teacher has read it yet.",
+    "The Urdu letters are Noto Nastaliq Urdu, under the SIL Open Font License (fonts/NASTALIQ-LICENCE.txt).",
+    "There is no Urdu voice in the app. Home activities ask a grown-up who speaks Urdu to say the words."
+  ]
+}
